@@ -144,4 +144,4 @@ MIT
 
 ---
 
-Made with ❤️ in Vietnam 🇻🇳
+Made with ❤️ in Vietnam VN
